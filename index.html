@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aryal Sajja — Portfolio</title>
+  <meta name="description" content="Personal site for Aryal Sajja" />
+  <meta property="og:title" content="Aryal Sajja — Portfolio" />
+  <meta property="og:description" content="Projects, writing, and ways to reach me." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root{--bg:#0b0c10;--card:#121419;--fg:#eaf0f1;--muted:#a8b3bd;--accent:#6ee7b7;--accent-2:#60a5fa}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Ubuntu,"Helvetica Neue",Arial,sans-serif;background:linear-gradient(180deg,#0b0c10 0%,#0f1115 100%);color:var(--fg);line-height:1.6}
+    a{color:var(--accent-2);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1000px;margin:0 auto;padding:24px}
+    header{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:16px 0}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:42px;height:42px;border-radius:12px;background:radial-gradient(120% 120% at 20% 20%, var(--accent) 0%, #34d399 45%, #10b981 60%, #111827 100%);box-shadow:0 10px 30px rgba(16,185,129,.35)}
+    nav{display:flex;gap:14px;flex-wrap:wrap}
+    nav a{padding:8px 12px;border-radius:10px;background:rgba(255,255,255,.04)}
+    .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;padding:32px;background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(255,255,255,0));border-radius:24px;border:1px solid rgba(255,255,255,.06)}
+    .hero h1{font-size:clamp(28px,5vw,48px);line-height:1.15;margin:0 0 12px}
+    .muted{color:var(--muted)}
+    .cta{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}
+    .btn{padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.08);background:#1a1f29;color:var(--fg);cursor:pointer}
+    .btn.primary{background:var(--accent-2);color:#0a0f1a;border:none}
+    .card{background:var(--card);border:1px solid rgba(255,255,255,.06);border-radius:20px;padding:20px}
+    .grid{display:grid;gap:16px}
+    @media (min-width:780px){.grid.cols-3{grid-template-columns:repeat(3,1fr)}}
+    section{margin:40px 0}
+    footer{margin:48px 0 12px;color:var(--muted);font-size:.9rem}
+    .chip{display:inline-block;padding:4px 10px;border:1px solid rgba(255,255,255,.12);border-radius:999px;margin-right:8px;font-size:.85rem}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div class="mono" style="letter-spacing:.4px">aryalsajja.com.np</div>
+          <div class="muted" style="font-size:.9rem">Welcome 👋</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Hi, I'm <span style="color:var(--accent)">Sajja Aryal</span>.</h1>
+        <p class="muted">A short intro about you goes here — your role (student/developer/designer), interests, and what you're currently working on.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">See my projects</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+        <div style="margin-top:14px">
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">Quick facts</h3>
+        <ul class="muted">
+          <li>📍 Based in Kathmandu (edit me)</li>
+          <li>🎯 Goals: learning web dev & shipping projects</li>
+          <li>📨 Email: you@aryalsajja.com.np</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid cols-3">
+        <article class="card">
+          <h3>Project One</h3>
+          <p class="muted">Describe what it does, the stack, and your contribution.</p>
+          <a href="#">View</a>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p class="muted">Another cool thing you built. Keep it short.</p>
+          <a href="#">View</a>
+        </article>
+        <article class="card">
+          <h3>Project Three</h3>
+          <p class="muted">Idea / WIP? That's fine — describe it here.</p>
+          <a href="#">View</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p class="muted">Write 3–5 sentences about your background, what you like working on, and what you want to do next. Keep it friendly and specific.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p>Best way to reach me is email: <a href="mailto:you@aryalsajja.com.np">you@aryalsajja.com.np</a></p>
+        <p>Elsewhere:
+          <a href="#">GitHub</a> ·
+          <a href="#">LinkedIn</a> ·
+          <a href="#">Twitter</a>
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="y"></span> Sajja Aryal • Built with GitHub Pages</div>
+    </footer>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear()</script>
+</body>
+</html>
